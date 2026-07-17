@@ -63,10 +63,10 @@ export const LoginButton = () => {
   return (
     <div className="container">
       <div className="card">
-        <h2>SSO with Iarpi</h2>
-        <p>Login using your Iarpi account via Laravel backend</p>
+        <h2>SSO with Visions Temporary</h2>
+        <p>Login using your Visions Temporary account via Laravel backend</p>
         <button className="btn btn-primary" onClick={handleLogin}>
-          Login with Iarpi
+          Login with Visions Temporary
         </button>
       </div>
     </div>
